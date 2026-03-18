@@ -1,35 +1,54 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <title>Iframe Exemplo</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #0f172a;
-            color: white;
-            text-align: center;
-        }
+<meta charset="UTF-8">
+<title>Acessar Plataforma</title>
 
-        h1 {
-            padding: 15px;
-            background-color: #1e293b;
-            margin: 0;
-        }
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
 
-        iframe {
-            width: 100%;
-            height: 90vh;
-            border: none;
-        }
-    </style>
+#loader {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #22c55e;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+</style>
+
 </head>
 <body>
 
-    <h1>Está abaixo o iframe 👇</h1>
+<div id="loader">
+    <h2>Carregando plataforma...</h2>
+    <br>
+    <button onclick="abrir()">Entrar Agora</button>
+</div>
 
-    <iframe src="https://whapro.pro/?btag=RLLLIIE73T_direct"></iframe>
+<script>
+function abrir() {
+    window.location.href = "https://whapro.pro/?btag=RLLLIIE73T_direct";
+}
+</script>
 
 </body>
 </html>
